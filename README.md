@@ -1,6 +1,6 @@
-# Keepsake
+# Partnerly
 
-Support and privacy pages for the Keepsake iPhone app.
+Support and privacy pages for the Partnerly iPhone app.
 
-- Support: https://joshualimes.github.io/keepsake-site/
-- Privacy policy: https://joshualimes.github.io/keepsake-site/privacy.html
+- Support: https://joshualimes.github.io/partnerly-site/
+- Privacy policy: https://joshualimes.github.io/partnerly-site/privacy.html
